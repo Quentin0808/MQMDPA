@@ -1,6 +1,6 @@
 function phase = build_phase_matrix(phase, T)
     
-    y = phase.var;                 % ???????MQMDPA ?? npa?CEF ?? y
+    y = phase.var;                 % MQMDPA-npa or CEF-y
     A = phase.comp_matrix;          % M = A*y
 
     dg = phase.grad(T, y);
